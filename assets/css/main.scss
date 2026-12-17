@@ -39,3 +39,28 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+
+/* Wider content layout */
+@media (min-width: 64em) {
+  .page {
+    width: 100%;
+    padding-right: 1em;
+  }
+
+  .page__inner-wrap {
+    width: 100%;
+  }
+
+  .page__content {
+    max-width: 100%;
+  }
+
+  .sidebar {
+    width: 20%;
+  }
+
+  .archive {
+    width: 80%;
+  }
+}
