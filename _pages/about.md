@@ -1,12 +1,15 @@
 ---
 permalink: /
-title: "About me"
+title: "About"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
-  - /about.html
 ---
 
-I am an assistant professor in the [Programming Languages Group](https://pl.ewi.tudelft.nl) at [TU Delft](https://www.tudelft.nl). Before moving to [TU Delft](https://www.tudelft.nl), I was an assistant professor at the [Computer Science Department](https://www.cse.iitd.ernet.in) at [IIT Delhi](https://home.iitd.ac.in). Previously, I have worked at various industrial R&D positions at [AMD](https://www.amd.com/), [TCS Research](https://en.wikipedia.org/wiki/Tata_Research_Development_and_Design_Centre), and [IBM Research](http://www.research.ibm.com/labs/india/).
+I am an Assistant Professor in the Programming Languages Group at the Faculty of Electrical Engineering, Mathematics and Computer Science (EEMCS), Delft University of Technology (TU Delft).
 
-My research interests are programming languages, compilers, and verification with a focus on concurrency and weak memory consistency models.
+My research interests include programming languages, compilers, formal verification, and parallel and concurrent systems and architectures. I work on the semantics and implementation of concurrency, weak memory models, compiler correctness, architecture-to-architecture translation, and analysis and verification techniques.
+
+I joined TU Delft in 2021. I have also been a Visiting Assistant Professor at the Department of Computer Science and Engineering, IIT Bombay (2025–2026), and previously held an Assistant Professor position at IIT Delhi. I received my PhD from the Max Planck Institute for Software Systems (MPI-SWS) in 2019 and my master's degree from IIT Kharagpur in 2008.
+
+**Contact:** [s.s.chakraborty@tudelft.nl](mailto:s.s.chakraborty@tudelft.nl)
