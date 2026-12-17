@@ -13,6 +13,12 @@ My research explores parallelism and concurrency at the intersection of programm
 - **Heterogeneous concurrency:** programming abstractions and mechanisms for systems combining heterogeneous processors and memory.
 - **Analysis and verification:** static analysis, model checking, and formal methods for concurrent and heterogeneous systems.
 
-## Previous industry research and development
+## Industry research and development (2008-2013)
 
-Before academia, I worked in research and development roles at AMD, TCS Research, and IBM Research, including work on optimizing compilers, automated software testing, model transformation, and parallelization.
+My industry experience includes research and development roles at:
+
+**AMD:** Optimizing compilers for CPUs and heterogeneous CPU–GPU systems.
+
+**TCS Research:** Automated software testing.
+
+**IBM Research:** Enterprise model-to-model transformation, automatic parallelization, and analysis tools for SAP applications.
