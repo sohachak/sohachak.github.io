@@ -70,7 +70,8 @@ H. Tunc, P. Abdulla, S. Chakraborty, Krishna S, U. Mathur, A. Pavlogiannis.
 - [**ASPLOS'23a**] [Probabilistic Concurrency Testing for Weak Memory Concurrency](papers/ASPLOS23-PCTWM.pdf). ([Artifact](https://zenodo.org/records/7225459)) <br>
 M. Gao, S. Chakraborty, B. Ozkan.
 - [**ASPLOS'23b**] [Risotto: A Dynamic Binary Translator for Weak Memory Model Architectures](papers/risotto-asplos23.pdf). ([Project page](https://binary-translation.github.io/)) <br>
-R. Gouicem*, D. Sprokholt*, J. Ruehl, R. Rocha, T. Spink, S. Chakraborty, P. Bhatotia. **<strong><font color="darkgreen">Distinguished Artifact Award</font></strong>**.
+R. Gouicem*, D. Sprokholt*, J. Ruehl, R. Rocha, T. Spink, S. Chakraborty, P. Bhatotia. <br>
+**<strong><font color="darkgreen">Distinguished Artifact Award</font></strong>**.
 
 ### 2022
 
