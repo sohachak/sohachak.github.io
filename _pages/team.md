@@ -12,7 +12,7 @@ I am privileged to work with some of the most talented and smart people.
 
 <!-- Add team members here -->
 
-- **MSc.** Kalle Struik, Ben Borg, Frederik van der Els, Dinu Blanovschi, Darwin Morris
+- Kalle Struik, Ben Borg, Frederik van der Els, Dinu Blanovschi, Darwin Morris
 
 ### Alumni
 
