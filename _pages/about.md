@@ -40,7 +40,7 @@ S. Reimers*, D. Sprokholt*, M. Fink, T. Augoustis, S. Kammermeier, R. Rocha, T. 
 - [**ASPLOS'26**] [vCXLGen: Automated Synthesis and Verification of CXL Bridges for Heterogeneous Architectures](papers/ASPLOS2026-vcxlgen.pdf). ([Artifact](https://zenodo.org/records/17939343)) <br> 
 A. Lefort, J. Pritzi, N. Carpentieri, D. Schall, S. Dittrich, S. Chakraborty, N. Oswald, P. Bhatotia. <br> 
 **<strong><font color="darkgreen">Best Paper Award</font></strong>**.
-- [**HPCA'26**] [$C^3$: CXL Coherence Controllers for Heterogeneous Architectures](papers/HPCA26-C3.pdf). <br>
+- [**HPCA'26**] [C3: CXL Coherence Controllers for Heterogeneous Architectures](papers/HPCA26-C3.pdf). <br>
   A. Lefort, D. Schall, N. Carpentieri, J. Pritzi, S. Chakraborty, N. Oswald, P. Bhatotia.
 
 ### 2025
