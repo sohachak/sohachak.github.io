@@ -16,7 +16,7 @@ author_profile: false
 
 <!-- Add former team members here -->
 
-- **PhD.** Dennis Sprokholt (Humboldt fellow at TU Munich)
+- **PhD.** Dennis Sprokholt (Humboldt fellow at TU Munich) <br>
 Thesis: [Correct Translation between Weak Memory Model Architectures](https://research.tudelft.nl/en/publications/correct-translation-between-weak-memory-model-architectures/)
 - **MSc.** Pieter van den Ham, Mingyu Gao (<a href="https://asplos-conference.org"><strong>ASPLOS'23a</strong></a>), Jeroen Kloppenburg, Zhiyang Liu,
   Daan de Graaf (<a href="https://vldb.org/2026/demonstrations.html"><strong>VLDB'26 Demo</strong></a>, <a href="https://2027.sigmod.org"><strong>SIGMOD'27</strong></a>), 
