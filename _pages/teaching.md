@@ -12,7 +12,7 @@ author_profile: true
 - CS4555 (Master). 2024– : [Parallel and Concurrent Programming]()
 - CS4555 (Master). 2022– : [Compiler Construction]()
 - CS4405 (Master). 2022–2024 : [Analysis of Concurrent and Distributed Programs](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=60097)
-- CESE4000 (Master). 2022, 2023 : [Software Fundamentals (Programming in Rust)]()
+- CESE4000 (Master). 2022-2023 : [Software Fundamentals (Programming in Rust)]()
 - CS4130 (Master). 2022– : [Seminar Programming Languages](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=57466)
 
 ### IIT Delhi
