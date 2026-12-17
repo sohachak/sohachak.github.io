@@ -20,9 +20,9 @@ I received my PhD from the Max Planck Institute for Software Systems (MPI-SWS) i
 
 ### 2027
 
-- [**ASPLOS'27**] — [Beyond the Fence: Sound Compilation for GPU and Heterogeneous CPU+GPU System](papers/ASPLOS2027-armptx.pdf). <br>
+- [**ASPLOS'27**] [Beyond the Fence: Sound Compilation for GPU and Heterogeneous CPU+GPU System](papers/ASPLOS2027-armptx.pdf). <br>
 D. Sprokholt, R. Levine, S. Sarkar, A. Goens, V. Nagarajan, S. Chakraborty.
-- [**ASPLOS'27**](https://www.asplos-conference.org/asplos2027/) — [Formalizing the User-Kernel Shared-Memory Boundary: The C/LKMM Compound Model](papers/ASPLOS2027-clkmm.pdf). <br>
+- [**ASPLOS'27**] [Formalizing the User-Kernel Shared-Memory Boundary: The C/LKMM Compound Model](papers/ASPLOS2027-clkmm.pdf). <br>
 H. Kapoor, S. Bagchi, A. Zhang, S. Chakraborty, M. Elver, A. Goens, S. Sarkar, R. Stutsman, V. Nagarajan.
 - [**SIGMOD'27**](https://2027.sigmod.org/) — [Algorithm Support for Graph Databases, Done Right](papers/SIGMOD2027-graphalg.pdf). <br>
   D. de Graaf, R. Brijder, S. Chakraborty, G. Fletcher, B. van de Wall, N. Yakovets.
