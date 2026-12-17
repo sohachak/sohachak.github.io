@@ -63,7 +63,7 @@ S. Chakraborty, Krishna S, U. Mathur, A. Pavlogiannis.
 
 ### 2023
 
-- [**PLDI'23a**] [Compound Memory Models](pldi23a.pdf). ([Artifact](https://zenodo.org/records/7779287)) <br>
+- [**PLDI'23a**] [Compound Memory Models](/files/papers/pldi23a.pdf). ([Artifact](https://zenodo.org/records/7779287)) <br>
 A. Goens, S. Chakraborty, S. Sarkar, S. Agarwal, N. Oswald, V. Nagarajan.
 - [**PLDI'23b**] [Optimal Reads-From Consistency Checking for C11-Style Memory Model](https://arxiv.org/pdf/2304.03714.pdf). ([Artifact](https://zenodo.org/records/7709506)) <br> 
 H. Tunc, P. Abdulla, S. Chakraborty, Krishna S, U. Mathur, A. Pavlogiannis.
