@@ -81,7 +81,7 @@ R. Rocha*, D. Sprokholt*, M. Fink, R. Gouicem, T. Spink, S. Chakraborty, P. Bhat
 
 ### 2021
 
-- [**FMCAD'21**] — [Robustness between Weak Memory Models](/files/papers/fmcad21.pdf). ([Artifact](https://www.st.ewi.tudelft.nl/sschakraborty/Fency-FMCAD21.zip)) <br>
+- [**FMCAD'21**] — [Robustness between Weak Memory Models](/files/papers/FMCAD2021-fency.pdf). ([Artifact](https://www.st.ewi.tudelft.nl/sschakraborty/Fency-FMCAD21.zip)) <br>
 S. Chakraborty. ([Project page](https://www.st.ewi.tudelft.nl/sschakraborty/mkrobustness.html))
 
 ### 2020
