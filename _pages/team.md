@@ -6,6 +6,8 @@ author_profile: false
 
 ## Team
 
+I am privileged to work with some of the most talented and smart people.
+
 ### Current Members
 
 <!-- Add team members here -->
