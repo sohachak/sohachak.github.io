@@ -1,3 +1,10 @@
+---
+title: "Services"
+permalink: /services/
+author_profile: true
+---
+ 
+ 
  <p align="justify">
  <ul>
 <li class="menu-item">Workshop Chair <a href="https://2025.eurosys.org/workshops.html">Eurosys'25 </a></li>
