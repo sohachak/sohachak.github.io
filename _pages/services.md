@@ -4,7 +4,7 @@ permalink: /services/
 author_profile: true
 ---
  
- 
+ <strong>Organizations</strong>
  <p align="justify">
  <ul>
 <li class="menu-item">Workshop Chair <a href="https://2025.eurosys.org/workshops.html">Eurosys'25 </a></li>
@@ -13,7 +13,7 @@ author_profile: true
 </p>
 
 
-
+</br></br>
 <strong>Committees</strong>
 </br></br>
 <a href="https://conferences.i-cav.org/2027/">CAV 2027 (PC)</a>,
