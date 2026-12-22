@@ -14,7 +14,7 @@ author_profile: true
 
 
 
-<strong>Committee</strong>
+<strong>Committees</strong>
 </br></br>
 <a href="https://conferences.i-cav.org/2027/">CAV 2027 (PC)</a>,
 <a href="https://www.asplos-conference.org/asplos2027/">ASPLOS 2027 (ERC)</a>,
