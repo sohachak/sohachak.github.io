@@ -10,3 +10,5 @@ main:
     url: /teaching/
   - title: "Team"
     url: /team/
+  - title: "Services"
+    url: /service/
